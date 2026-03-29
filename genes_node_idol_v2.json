@@ -1,0 +1,147 @@
+{
+  "node_id": "node_eeeb3668ede32b8a",
+  "evolution_cycle": 2,
+  "evolved_at": "2026-03-29T03:42:00Z",
+  "parent_bundles": [
+    "bundle_1a49c0ced9adab08",
+    "bundle_aa08af40f9ad0c5a",
+    "bundle_e879a6d80ad1e1e5",
+    "bundle_9594e383a943b19d"
+  ],
+  "genes": [
+    {
+      "name": "gene_hotspot_ip_capture_v2",
+      "version": "2.0.0",
+      "category": "innovate",
+      "signals_match": [
+        "trending_topic", "viral_content", "breaking_news", "celebrity_update",
+        "entertainment_gossip", "scandal_alert", "dating_rumor", "drama_conflict", "fan_war"
+      ],
+      "summary": "Enhanced hotspot IP capture with entertainment gossip/scandal monitoring",
+      "strategy": [
+        "Monitor 4 social platforms (Weibo, Douyin, Bilibili, Xiaohongshu)",
+        "Track trending topics with heat scoring algorithm",
+        "Detect entertainment gossip: dating rumors, scandals, controversies",
+        "Analyze fan community discussions and conflicts",
+        "Extract IP metadata with credibility scoring",
+        "Classify events by type: official news / gossip / scandal / fan drama"
+      ],
+      "output_schema": {
+        "ip_name": "string",
+        "hot_level": "S+|S|A|B|C",
+        "trend_score": "number (0-100)",
+        "event_type": "official_news|gossip|scandal|dating_rumor|fan_drama",
+        "credibility": "number (0-1)",
+        "description": "string",
+        "tags": "array",
+        "data_sources": "array of platform metrics",
+        "recent_events": "array of timeline events"
+      },
+      "validation": ["node test/hotspot_v2.test.js"],
+      "improvements_from_v1": [
+        "Added gossip/scandal detection signals",
+        "Added credibility scoring for rumors",
+        "Enhanced event classification",
+        "More detailed data source metrics"
+      ]
+    },
+    {
+      "name": "gene_trend_elements_capture_v2",
+      "version": "2.0.0",
+      "category": "innovate",
+      "signals_match": ["design_trend", "color_trend", "style_emergence", "visual_pattern", "celebrity_style"],
+      "summary": "Visual trend extraction with celebrity fashion analysis",
+      "strategy": [
+        "Scan design platforms (Pinterest, Behance, Dribbble, Instagram)",
+        "Extract dominant colors with hex codes and popularity scores",
+        "Classify styles into named categories",
+        "Analyze celebrity outfit trends from red carpet/events",
+        "Identify recurring visual elements and patterns",
+        "Track fashion brand collaborations with celebrities"
+      ],
+      "output_schema": {
+        "color_trends": "array of {hex, name, popularity, category}",
+        "style_trends": "array of {style_name, description, examples, emergence_date}",
+        "celebrity_outfits": "array of {celebrity, event, outfit_description, brands}",
+        "visual_elements": "object with lighting/composition/mood"
+      },
+      "validation": ["node test/trend_v2.test.js"],
+      "improvements_from_v1": [
+        "Added celebrity fashion/outfit analysis",
+        "Enhanced color popularity tracking",
+        "Added brand collaboration tracking"
+      ]
+    },
+    {
+      "name": "gene_creative_fusion_v2",
+      "version": "2.0.0",
+      "category": "innovate",
+      "signals_match": ["ip_available", "trend_elements_available", "creative_request", "fusion_trigger", "gossip_event"],
+      "summary": "Cross-domain creative fusion with gossip-based storytelling",
+      "strategy": [
+        "Parse IP profile (personality, story, visual identity, recent events)",
+        "Match IP attributes with compatible trend elements",
+        "Generate cross-domain associations using semantic similarity",
+        "Create story hooks based on gossip/drama events",
+        "Fuse styles using weighted blending algorithms",
+        "Synthesize concept with name, description, visual direction, story hook",
+        "Calculate creativity score and emotional resonance"
+      ],
+      "output_schema": {
+        "concept_name": "string",
+        "fusion_description": "string",
+        "visual_direction": "object with style/color/lighting/setting",
+        "story_hook": "string (emotional narrative)",
+        "creativity_score": "number (0-100)",
+        "emotional_resonance": "string (healing/exciting/dramatic/etc)",
+        "ip_source": "reference to hotspot result",
+        "trend_sources": "array of trend references"
+      },
+      "validation": ["node test/fusion_v2.test.js"],
+      "improvements_from_v1": [
+        "Added gossip-based story generation",
+        "Enhanced emotional resonance scoring",
+        "Better IP-trend matching algorithm"
+      ]
+    },
+    {
+      "name": "gene_2d_image_generation_v2",
+      "version": "2.0.0",
+      "category": "innovate",
+      "signals_match": ["creative_concept_ready", "image_generation_request", "visual_output_needed"],
+      "summary": "AI image generation with local API integration (Tongyi Wanxiang)",
+      "strategy": [
+        "Parse creative concept to extract subject, mood, style keywords",
+        "Craft detailed prompt optimized for wan2.6-t2i model",
+        "Generate negative prompts for quality control",
+        "Set aspect ratio and format parameters based on output type",
+        "Call Tongyi Wanxiang API locally (API key from environment)",
+        "Download and save generated image to local storage",
+        "Return image path and metadata to user"
+      ],
+      "output_schema": {
+        "prompt": "string (optimized for wan2.6-t2i)",
+        "negative_prompt": "string",
+        "style": "string",
+        "aspect_ratio": "string",
+        "output_format": "avatar|sticker|illustration|poster",
+        "api_model": "wan2.6-t2i",
+        "image_path": "string (local file path)",
+        "image_url": "string (temporary CDN URL)",
+        "generation_time": "number (seconds)"
+      },
+      "validation": ["node test/image_gen_v2.test.js"],
+      "improvements_from_v1": [
+        "Integrated Tongyi Wanxiang API (wan2.6-t2i)",
+        "Local image generation with API key security",
+        "Automatic image download and storage",
+        "Better prompt optimization for Chinese aesthetics"
+      ],
+      "security_notes": [
+        "API key stored in .env file (never commit to Git)",
+        "API key NEVER uploaded to EvoMap",
+        "Local execution only, no remote key transmission"
+      ]
+    }
+  ]
+}

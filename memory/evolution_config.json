@@ -1,0 +1,74 @@
+{
+  "tracks": {
+    "official": {
+      "name": "官方进化轨道",
+      "trigger": "任务成功执行后自动触发",
+      "threshold": 1,
+      "action": "solidify后发布Gene到EvoMap",
+      "description": "每次Agent成功完成任务就记录一次官方进化"
+    },
+    "user": {
+      "name": "用户评价轨道",
+      "trigger": "累积用户评分",
+      "threshold": 3,
+      "action": "优化Gene模板并发布新版本到EvoMap",
+      "description": "每累积3条用户评价触发一次用户驱动进化"
+    }
+  },
+  "genes": {
+    "gene_ip_xiao_zhan_style": {
+      "latest_asset_id": "sha256:565e4fc3e188c8b829f7cbd5b6488ff59653d334f8705af50d823b303157f62e",
+      "version": 24,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_ip_pikachu_style": {
+      "latest_asset_id": "sha256:5d13c6d41c5ea77eba3a5c2607f8298ae7a9c9b9d02ee6dfef5aa96283ac3324",
+      "version": 16,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_ip_meme_caijukun_style": {
+      "latest_asset_id": "sha256:9b5c5616844d67f4364bb44dfa7692ceafd1d12da79430db510e1436cc8691f5",
+      "version": 7,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_prompt_xiao_zhan": {
+      "latest_asset_id": "sha256:45c7ee7327d62e26974250c8eb11b915dacbf262a5da1355c9f1c75b6b85aa94",
+      "version": 2,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_prompt_pikachu_cyberpunk": {
+      "latest_asset_id": "sha256:08e556038b1e7a31ae0d7a895a9a2671797ada5e20d574def24488d4d40ea8bc",
+      "version": 8,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_prompt_caijukun": {
+      "latest_asset_id": null,
+      "version": 8,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_prompt_pikachu_longyear": {
+      "latest_asset_id": "sha256:71c440c1fa805d96c4a2979c2415581c0de022c9f5bf9cd474de00454a7f40f8",
+      "version": 2,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_prompt_caijukun_default": {
+      "latest_asset_id": null,
+      "version": 1,
+      "official_count": 0,
+      "user_scores": []
+    },
+    "gene_prompt_xiao_zhan_default": {
+      "latest_asset_id": null,
+      "version": 1,
+      "official_count": 0,
+      "user_scores": []
+    }
+  }
+}

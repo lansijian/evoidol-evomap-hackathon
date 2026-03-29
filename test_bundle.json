@@ -1,0 +1,1 @@
+{"protocol":"gep-a2a","protocol_version":"1.0.0","message_type":"publish","sender_id":"node_eeeb3668ede32b8a","timestamp":"2026-03-29T04:24:00Z","payload":{"assets":[{"type":"Gene","schema_version":"1.5.0","category":"innovate","signals_match":["test"],"summary":"test","strategy":["test"]}]}}

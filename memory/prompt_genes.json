@@ -1,0 +1,149 @@
+{
+  "xiao_zhan": {
+    "default": {
+      "current_prompt": "Chinese ancient martial arts style, Xiao Zhan character from drama Cang Hai Chuan, traditional hanfu costume, ink painting background, moonlight, dramatic lighting, high quality, detailed facial features, cinematic, enhanced",
+      "version": 6,
+      "user_scores": [],
+      "evolution_log": [
+        {
+          "timestamp": "2026-03-28T18:44:53.525Z",
+          "feedback": "太暗了",
+          "score": 6,
+          "improvements": [
+            "enhanced quality"
+          ]
+        },
+        {
+          "timestamp": "2026-03-28T18:45:37.075Z",
+          "feedback": "太暗",
+          "score": 5
+        },
+        {
+          "timestamp": "2026-03-28T18:51:28.891Z",
+          "feedback": "太暗",
+          "score": 5,
+          "improvements": [
+            "bright lighting",
+            "vivid colors",
+            "luminous"
+          ]
+        }
+      ]
+    }
+  },
+  "pikachu": {
+    "cyberpunk": {
+      "current_prompt": "一只可爱的柴犬 Shiba Inu 狗狗，穿白色背带裤，梳着中分头型，面带可爱表情，左手拿刀右手拿盾，赛博朋克风格，霓虹灯光，机械装甲，电子黄色光泽，未来城市背景，闪电特效，动作姿势，高画质，4K",
+      "version": 7,
+      "user_scores": [],
+      "evolution_log": [
+        {
+          "timestamp": "2026-03-28T18:26:37.830Z",
+          "feedback": "太暗了",
+          "old_prompt": "Pikachu cyberpunk transformation, mechanical armor plating, neon electric yellow, holographic circuit patterns, futuristic city background, lightning effects, dramatic pose, ultra detailed, 4k",
+          "new_prompt": "Pikachu cyberpunk transformation, mechanical armor plating, neon electric yellow, holographic circuit patterns, futuristic city background, lightning effects, dramatic pose, ultra detailed, 4k, bright lighting, vivid colors, luminous",
+          "improvements": [
+            "bright lighting, vivid colors, luminous"
+          ],
+          "version": 2
+        },
+        {
+          "timestamp": "2026-03-28T18:45:37.076Z",
+          "feedback": "太假",
+          "score": 4
+        },
+        {
+          "timestamp": "2026-03-28T18:51:45.380Z",
+          "feedback": "太假",
+          "score": 4,
+          "improvements": [
+            "photorealistic",
+            "ultra detailed",
+            "professional quality"
+          ]
+        },
+        {
+          "timestamp": "2026-03-29T00:42:58.462Z",
+          "feedback": "同步更新皮卡丘基因，使用柴犬+中文详细提示词",
+          "improvements": [
+            "柴犬 Shiba Inu",
+            "中文提示词",
+            "刀盾形象"
+          ],
+          "version": 7
+        }
+      ]
+    },
+    "longyear": {
+      "current_prompt": "Pikachu Chinese New Year dragon version, red and gold colors, auspicious cloud patterns, dragon scales texture, festive background, cute but powerful, high quality illustration",
+      "version": 1,
+      "user_scores": [],
+      "evolution_log": []
+    },
+    "powerful": {
+      "current_prompt": "Pikachu muscular warrior version, battle armor, intense expression, thunderstorm background, action pose, epic lighting, detailed",
+      "version": 1,
+      "user_scores": [],
+      "evolution_log": []
+    }
+  },
+  "caijukun": {
+    "default": {
+      "current_prompt": "一只可爱的柴犬 Shiba Inu 狗狗狗狗头像造型，穿白色背带裤+细肩带，梳着中分头型（参考蔡徐坤），面带自信微笑表情，左手拿着篮球做运球姿势，右手拿着盾牌保护，站立全身照，清爽干净背景，动漫卡通风格，色彩明亮活泼，高画质，4K",
+      "version": 8,
+      "user_scores": [
+        2
+      ],
+      "evolution_log": [
+        {
+          "timestamp": "2026-03-28T18:45:37.076Z",
+          "feedback": "不够暖",
+          "score": 6
+        },
+        {
+          "timestamp": "2026-03-28T18:51:52.675Z",
+          "feedback": "不够暖",
+          "score": 6,
+          "improvements": [
+            "warm tones",
+            "soft lighting",
+            "comforting"
+          ]
+        },
+        {
+          "timestamp": "2026-03-29T00:34:25.083Z",
+          "feedback": "不够像蔡徐坤，要狗穿背带裤中分头拿刀盾",
+          "score": 2,
+          "old_prompt": "Cai Xukun Minecraft parody, holding sword and shield pixel art style mixed with realistic portrait, funny expression, meme energy, vibrant colors, comic style, pop art",
+          "new_prompt": "A funny dog character wearing braces and middle-parted hair like Cai Xukun, holding sword in left hand and shield in right hand, pixel art meme style, vibrant colors, pop art, Chinese meme humor",
+          "improvements": [
+            "dog character (狗)",
+            "braces and middle-parted hair (背带裤+中分头)",
+            "holding sword and shield (刀盾)"
+          ],
+          "version": 6
+        },
+        {
+          "timestamp": "2026-03-29T00:42:58.462Z",
+          "feedback": "狗的面部形象不行，要柴犬品种，提示词用中文详细描述",
+          "score": 2,
+          "improvements": [
+            "柴犬 Shiba Inu 品种",
+            "中文详细提示词",
+            "背带裤+中分头+刀盾"
+          ],
+          "version": 7
+        },
+        {
+          "timestamp": "2026-03-29T00:46:41.515Z",
+          "feedback": "使用博查搜索获取蔡徐坤背带裤篮球参考，优化提示词",
+          "improvements": [
+            "融入搜索关键词：中分头背带裤、篮球、坤式篮球风"
+          ],
+          "version": 8,
+          "source": "bocha"
+        }
+      ]
+    }
+  }
+}

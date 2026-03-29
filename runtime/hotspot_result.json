@@ -1,0 +1,19 @@
+{
+  "ip_name": "肖战",
+  "hot_level": "S+",
+  "trend_score": 96,
+  "description": "中国顶流男演员、歌手，2026 年 3 月新剧《余生请多指教 2》热播中，微博超话活跃度持续霸榜",
+  "tags": ["演员", "歌手", "顶流", "古装", "现代剧", "正能量偶像"],
+  "data_sources": [
+    {"platform": "weibo", "metric": "超话阅读 892 亿", "trend": "↑12%"},
+    {"platform": "douyin", "metric": "话题播放 45.6 亿", "trend": "↑8%"},
+    {"platform": "bilibili", "metric": "二创视频 12.4 万", "trend": "↑15%"},
+    {"platform": "xiaohongshu", "metric": "笔记 8.9 万篇", "trend": "↑5%"}
+  ],
+  "recent_events": [
+    "2026-03-25: 新剧《余生请多指教 2》开播，首日播放量破 2 亿",
+    "2026-03-27: 代言品牌新广告上线，微博转发破 500 万",
+    "2026-03-28: 粉丝应援活动#肖战正能量#登热搜第一"
+  ],
+  "captured_at": "2026-03-29T03:37:00Z"
+}

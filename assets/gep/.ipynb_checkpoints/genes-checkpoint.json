@@ -1,0 +1,410 @@
+{
+  "version": 2,
+  "genes": [
+    {
+      "id": "gene_hot_ip_capture",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "热点 IP 捕捉 Agent。使用博查搜索 API 实时抓取指定 IP(肖战/皮卡丘/蔡徐坤)的最新动态，提取热点事件核心关键词，识别当前流行元素和梗，输出标准化热点数据结构供下游 Agent 使用。搜索策略：肖战搜「藏海传 最新」「肖战 微博」，皮卡丘搜「皮卡丘 2026」「宝可梦 热点」，蔡徐坤搜「蔡徐坤 最新」「我的刀盾 梗」",
+      "strategy": [
+        "search_ip_latest_news_with_bocha_api",
+        "extract_hotspot_keywords_from_results",
+        "identify_trending_elements_and_memes",
+        "output_structured_hotspot_data_json",
+        "cache_results_for_downstream_agents"
+      ],
+      "signals_match": [
+        "热点 IP",
+        "明星动态",
+        "实时抓取",
+        "关键词提取",
+        "流行元素",
+        "博查搜索",
+        "IP 追踪"
+      ],
+      "validation": [
+        "node validate_gene.js gene_hot_ip_capture"
+      ],
+      "tags": [
+        "hotspot-capture",
+        "ip-tracking",
+        "realtime-search",
+        "keyword-extraction",
+        "trending"
+      ],
+      "summary": "热点 IP 捕捉 Agent，实时抓取明星/动漫 IP 最新动态，提取核心关键词",
+      "confidence": 0.92,
+      "blast_radius": {
+        "files": 1,
+        "lines": 150
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.92
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      },
+      "model_name": "bocha-search-api",
+      "skill_id": "evoidol-hotspot@2.0.0"
+    },
+    {
+      "id": "gene_trend_elements_capture",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "流行元素捕捉 Agent。搜索 2026 年头像/表情包/壁纸/贴纸的流行趋势，提取流行风格 (赛博朋克/蒸汽波/极简/可爱)，识别热门配色 (中国红/霓虹紫/莫兰迪)，分析设计技法趋势 (3D/扁平/手绘/渐变)，输出标准化流行元素数据结构供创意组合使用",
+      "strategy": [
+        "search_trend_by_category_avatar_meme_wallpaper_sticker",
+        "extract_style_keywords_cyberpunk_vaporwave_minimal",
+        "identify_color_trends_chinese_red_neon_pastel",
+        "analyze_technique_trends_3d_flat_handdrawn_gradient",
+        "output_structured_trend_elements_json"
+      ],
+      "signals_match": [
+        "流行元素",
+        "设计趋势",
+        "风格关键词",
+        "配色方案",
+        "技法分析",
+        "2026 趋势",
+        "视觉元素"
+      ],
+      "validation": [
+        "node validate_gene.js gene_trend_elements_capture"
+      ],
+      "tags": [
+        "trend-capture",
+        "design-elements",
+        "style-analysis",
+        "color-trends",
+        "visual-trends"
+      ],
+      "summary": "流行元素捕捉 Agent，分析 2026 年视觉设计趋势，提取风格/配色/技法元素",
+      "confidence": 0.90,
+      "blast_radius": {
+        "files": 1,
+        "lines": 120
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.90
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      },
+      "model_name": "bocha-search-api",
+      "skill_id": "evoidol-trend@1.0.0"
+    },
+    {
+      "id": "gene_creative_combination",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "脑洞创意 Agent。读取热点 IP 数据 + 流行元素数据，智能组合生成 4 类创意方案：1)风格融合 (热点事件×流行风格) 2)配色主题 (热点事件×流行配色) 3)主题技法 (流行主题×流行技法) 4)多重融合 (热点 + 风格 + 配色三重融合)。输出带置信度的创意方案和可直接用于图片生成的提示词",
+      "strategy": [
+        "load_hotspot_data_and_trend_elements_data",
+        "generate_style_fusion_combinations",
+        "generate_color_theme_combinations",
+        "generate_theme_technique_combinations",
+        "generate_multi_fusion_combinations",
+        "output_creative_schemes_with_confidence_scores"
+      ],
+      "signals_match": [
+        "脑洞创意",
+        "创意组合",
+        "热点融合",
+        "风格融合",
+        "提示词生成",
+        "创意方案",
+        "IP 融合"
+      ],
+      "validation": [
+        "node validate_gene.js gene_creative_combination"
+      ],
+      "tags": [
+        "creative-combination",
+        "ip-fusion",
+        "prompt-generation",
+        "idea-synthesis",
+        "multi-fusion"
+      ],
+      "summary": "脑洞创意 Agent，基于热点 IP+ 流行元素智能生成 4 类创意组合方案",
+      "confidence": 0.88,
+      "blast_radius": {
+        "files": 1,
+        "lines": 180
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.88
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      },
+      "model_name": "creative-synthesis",
+      "skill_id": "evoidol-creative@1.0.0"
+    },
+    {
+      "id": "gene_2d_generation",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "2D 图片生成 Agent。接收 IP 名称和风格描述，调用千问 wanx2.1-t2i-turbo 生成图片。支持头像/表情包/壁纸/贴纸多种格式。自动轮询任务状态 (最多 60 秒)，下载图片到本地/output/images 目录，返回文件路径。内置 IP 专属提示词模板：明星类 (国风武侠美男)、动漫类 (可爱宝可梦)、搞笑类 (潮流明星)",
+      "strategy": [
+        "receive_ip_name_and_style_description",
+        "build_ip_specific_prompt_template",
+        "submit_wanx21_t2i_turbo_generation_task",
+        "poll_task_status_max_60_seconds",
+        "download_image_to_local_output_directory",
+        "return_file_path_for_downstream_use"
+      ],
+      "signals_match": [
+        "2D 生成",
+        "图片生成",
+        "头像生成",
+        "表情包",
+        "wanx2.1",
+        "千问绘图",
+        "IP 形象"
+      ],
+      "validation": [
+        "node validate_gene.js gene_2d_generation"
+      ],
+      "tags": [
+        "2d-generation",
+        "image-synthesis",
+        "avatar-generation",
+        "meme-creation",
+        "wanx-api"
+      ],
+      "summary": "2D 图片生成 Agent，调用千问 wanx2.1 生成 IP 形象头像/表情包/壁纸/贴纸",
+      "confidence": 0.94,
+      "blast_radius": {
+        "files": 1,
+        "lines": 200
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.94
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      },
+      "model_name": "wanx2.1-t2i-turbo",
+      "skill_id": "evoidol-image@2.0.0"
+    },
+    {
+      "id": "gene_ip_xiao_zhan_style",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "生成肖战《藏海传》造型的迷你卡通版本。国风武侠美男风格，精致可爱。用于头像、壁纸、表情包等。描述造型细节：发髻、服饰、配色、气质",
+      "strategy": [
+        "search_xiao_zhan_canghai_image",
+        "extract_key_visual_features",
+        "generate_mini_cartoon_style_description",
+        "add_chinese_costume_details",
+        "output_avatar_sticker_format"
+      ],
+      "signals_match": [
+        "肖战xx",
+        "藏海传",
+        "古装xx",
+        "迷你卡通",
+        "国风美男",
+        "头像xx",
+        "藏海传造型"
+      ],
+      "validation": [
+        "node validate_gene.js gene_ip_xiao_zhan_style"
+      ],
+      "tags": [
+        "celebrity-ip",
+        "xiao-zhan",
+        "canghai-chuan",
+        "chinese-drama",
+        "mini-cartoon",
+        "avatar"
+      ],
+      "summary": "肖战《藏海传》国风武侠迷你卡通风格，精致可爱头像",
+      "confidence": 0.92,
+      "blast_radius": {
+        "files": 2,
+        "lines": 80
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.92
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      }
+    },
+    {
+      "id": "gene_ip_pikachu_style",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "生成威猛版龙年皮卡丘造型。中国红+金色龙鳞装饰，传统战士铠甲风格，霸气威武但保留皮卡丘的可爱特征。龙角、龙鳞尾巴、铠甲披风",
+      "strategy": [
+        "analyze_pikachu_base_characteristics",
+        "integrate_chinese_dragon_year_elements",
+        "design_warrior_armor_style",
+        "blend_fierce_and_cute_features",
+        "output_3d_model_description"
+      ],
+      "signals_match": [
+        "皮卡丘",
+        "龙年xx",
+        "威猛xx",
+        "战士xx",
+        "中国红",
+        "龙鳞xx",
+        "铠甲xx",
+        "进化版"
+      ],
+      "validation": [
+        "node validate_gene.js gene_ip_pikachu_style"
+      ],
+      "tags": [
+        "anime-ip",
+        "pikachu",
+        "pokemon",
+        "dragon-year",
+        "warrior-style",
+        "fierce",
+        "chinese-style"
+      ],
+      "summary": "威猛版龙年皮卡丘，中国红战士风格，霸气可爱兼具",
+      "confidence": 0.95,
+      "blast_radius": {
+        "files": 2,
+        "lines": 80
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.95
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      }
+    },
+    {
+      "id": "gene_ip_meme_caijukun_style",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "用我的刀盾蔡徐坤造型的沙雕恶搞风格。篮球运动员穿搭，定制球衣号码'8'，手持篮球和盾牌。融入鸡你太美、坤坤等经典梗元素，打造'变异偶像'的失控喜感",
+      "strategy": [
+        "research_cai_xukun_latest_news",
+        "apply_my_dao_dun_character_style",
+        "integrate_classic_meme_elements",
+        "generate_exaggerated_parody_content",
+        "output_entertainment_meme_format"
+      ],
+      "signals_match": [
+        "蔡徐坤",
+        "我的刀盾",
+        "恶搞xx",
+        "鸡你太美",
+        "沙雕xx",
+        "篮球xx",
+        "梗图xx"
+      ],
+      "validation": [
+        "node validate_gene.js gene_ip_meme_caijukun_style"
+      ],
+      "tags": [
+        "meme",
+        "parody",
+        "caijukun",
+        "my-dao-dun",
+        "viral-content",
+        "entertainment"
+      ],
+      "summary": "我的刀盾蔡徐坤恶搞造型，沙雕梗文化内容生成",
+      "confidence": 0.88,
+      "blast_radius": {
+        "files": 2,
+        "lines": 80
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.88
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      }
+    },
+    {
+      "id": "gene_3d_tripo_generation",
+      "type": "Gene",
+      "schema_version": "1.5.0",
+      "category": "innovate",
+      "prompt_template": "使用 Tripo3D 进行3D模型生成。用户只需描述想要的内容{{description}}，自动完成：1) AI生成3D模型 2) 自动绑骨做动画 3) 转LEGO风格 4) 导出6种格式(GLB/FBX/OBJ/STL/USDZ/3MF) 5) PBR材质贴图 6) 重新贴图 7) 高精度减面优化。生成结果保存到{{output_dir}}",
+      "strategy": [
+        "parse_user_description_and_extract_3d_requirements",
+        "invoke_tripo3d_api_to_generate_3d_model",
+        "apply_skeleton_rigging_for_character_animation",
+        "convert_3d_model_to_lego_voxel_style",
+        "export_model_to_multiple_formats_glb_fbx_obj_stl",
+        "apply_pbr_material_and_retexturing",
+        "optimize_polygon_count_for_target_platform"
+      ],
+      "signals_match": [
+        "3D模型",
+        "生成3D",
+        "tripo",
+        "3D建模",
+        "LEGO风格",
+        "自动绑骨",
+        "导出GLB",
+        "PBR贴图"
+      ],
+      "validation": [
+        "node validate_gene.js gene_3d_tripo_generation"
+      ],
+      "tags": [
+        "3d-generation",
+        "tripo3d",
+        "modeling",
+        "animation",
+        "lego",
+        "export"
+      ],
+      "summary": "EvoIdol 3D生成基因，一句话生成3D模型并自动处理动画、LEGO风格、多格式导出",
+      "confidence": 0.95,
+      "blast_radius": {
+        "files": 5,
+        "lines": 200
+      },
+      "outcome": {
+        "status": "success",
+        "score": 0.95
+      },
+      "env_fingerprint": {
+        "platform": "linux",
+        "arch": "x64",
+        "node_version": "v24.14.0"
+      },
+      "model_name": "tripo3d-api",
+      "skill_id": "tripo-3d-generation@1.4.1"
+    }
+  ]
+}

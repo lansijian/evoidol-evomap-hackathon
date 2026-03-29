@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EvoIdol // 进化偶像协议</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0a1a;
+      color: #e0e0e0;
+      font-family: 'Courier New', monospace;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container { max-width: 1400px; margin: 0 auto; }
+    
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #1a1a2e, #16213e);
+      border: 1px solid #6C63FF;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    .title { font-size: 28px; font-weight: bold; color: #6C63FF; text-shadow: 0 0 10px #6C63FF; }
+    .status { display: flex; align-items: center; gap: 15px; }
+    .status-dot {
+      width: 12px; height: 12px; background: #00ff88; border-radius: 50%;
+      box-shadow: 0 0 10px #00ff88; animation: pulse 2s infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.5} }
+    .cycle { color: #00B4D8; font-size: 14px; }
+    
+    /* Gene Cards */
+    .gene-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .gene-card {
+      background: #1a1a2e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 20px;
+      transition: all 0.3s;
+    }
+    .gene-card:hover { border-color: #6C63FF; box-shadow: 0 0 20px rgba(108,99,255,0.3); }
+    .gene-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+    .gene-icon { font-size: 32px; }
+    .gene-score { font-size: 24px; color: #00B4D8; font-weight: bold; }
+    .gene-name { font-size: 18px; color: #fff; margin-bottom: 5px; }
+    .gene-type { font-size: 12px; color: #888; }
+    .gene-content { background: #0a0a1a; padding: 10px; border-radius: 4px; margin: 10px 0; font-size: 12px; color: #aaa; }
+    .gene-tag {
+      display: inline-block; padding: 4px 12px; border-radius: 12px; font-size: 11px;
+      background: #6C63FF; color: #fff;
+    }
+    .gene-tag.active { background: #00ff88; color: #000; }
+    .gene-tag.candidate { background: #ff6b6b; }
+    
+    /* Timeline */
+    .timeline-section {
+      background: #1a1a2e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .section-title { color: #6C63FF; font-size: 16px; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #333; }
+    .timeline { position: relative; padding-left: 20px; }
+    .timeline::before {
+      content: ''; position: absolute; left: 5px; top: 0; bottom: 0;
+      width: 2px; background: linear-gradient(180deg, #6C63FF, #00B4D8);
+    }
+    .timeline-item {
+      position: relative; padding: 10px 0 10px 20px; border-left: 2px solid transparent;
+      margin-left: -2px;
+    }
+    .timeline-item:hover { border-left-color: #6C63FF; }
+    .timeline-item::before {
+      content: ''; position: absolute; left: -5px; top: 15px;
+      width: 10px; height: 10px; background: #6C63FF; border-radius: 50%;
+    }
+    .timeline-intent { color: #00B4D8; font-size: 12px; }
+    .timeline-gene { color: #fff; font-size: 14px; }
+    .timeline-result { color: #aaa; font-size: 12px; }
+    .timeline-time { color: #666; font-size: 11px; }
+    
+    /* Content Stream */
+    .stream-section {
+      background: #1a1a2e;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 20px;
+    }
+    .stream-grid { display: grid; gap: 15px; }
+    .stream-item {
+      background: #0a0a1a;
+      padding: 15px;
+      border-radius: 6px;
+      border-left: 3px solid #6C63FF;
+    }
+    .stream-header { display: flex; justify-content: space-between; margin-bottom: 8px; }
+    .stream-ip { color: #6C63FF; font-weight: bold; }
+    .stream-score {
+      background: linear-gradient(135deg, #6C63FF, #00B4D8);
+      color: #fff; padding: 2px 8px; border-radius: 10px; font-size: 12px;
+    }
+    .stream-content { color: #ccc; font-size: 13px; line-height: 1.5; }
+    
+    /* Loading */
+    .loading { text-align: center; padding: 40px; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <div class="title">EvoIdol // 进化偶像协议</div>
+      <div class="status">
+        <span class="status-dot"></span>
+        <span>ONLINE</span>
+        <span class="cycle">进化轮次: <span id="cycle">#0013</span></span>
+      </div>
+    </div>
+    
+    <!-- Gene Cards -->
+    <div class="gene-grid" id="geneCards">
+      <div class="loading">加载中...</div>
+    </div>
+    
+    <!-- Timeline -->
+    <div class="timeline-section">
+      <div class="section-title">🕐 进化时间线</div>
+      <div class="timeline" id="timeline">
+        <div class="loading">加载中...</div>
+      </div>
+    </div>
+    
+    <!-- Content Stream -->
+    <div class="stream-section">
+      <div class="section-title">📝 实时内容流</div>
+      <div class="stream-grid" id="stream">
+        <div class="loading">加载中...</div>
+      </div>
+    </div>
+  </div>
+  
+  <script>
+    const BASE = '';
+    const IP_MAP = {
+      'gene_ip_xiao_zhan_style': { icon: '🎭', name: '肖战·藏海传' },
+      'gene_ip_pikachu_style': { icon: '⚡', name: '皮卡丘·变体' },
+      'gene_ip_meme_caijukun_style': { icon: '🎮', name: '蔡徐坤·刀盾' }
+    };
+    
+    async function loadJSON(path) {
+      try {
+        const r = await fetch(path);
+        return await r.json();
+      } catch { return null; }
+    }
+    
+    async function init() {
+      const [log, events, genes] = await Promise.all([
+        loadJSON('memory/evoidol_log.json'),
+        loadJSON('assets/gep/events.jsonl'),
+        loadJSON('assets/gep/genes.json')
+      ]);
+      
+      renderGeneCards(log || [], genes?.genes || []);
+      renderTimeline(events || []);
+      renderStream(log || []);
+    }
+    
+    function renderGeneCards(log, genes) {
+      const container = document.getElementById('geneCards');
+      const geneIds = ['gene_ip_xiao_zhan_style', 'gene_ip_pikachu_style', 'gene_ip_meme_caijukun_style'];
+      
+      let html = '';
+      for (const id of geneIds) {
+        const info = IP_MAP[id] || { icon: '❓', name: id };
+        const entries = log.filter(l => l.gene_id === id);
+        const latest = entries[entries.length - 1];
+        const score = latest?.engagement_score?.toFixed(1) || '--';
+        const count = entries.length;
+        const preview = latest?.content?.slice(0, 50) || '暂无内容';
+        
+        html += `
+          <div class="gene-card">
+            <div class="gene-header">
+              <span class="gene-icon">${info.icon}</span>
+              <span class="gene-score">${score}</span>
+            </div>
+            <div class="gene-name">${info.name}</div>
+            <div class="gene-type">${id}</div>
+            <div class="gene-content">${preview}...</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;">
+              <span style="color:#888;font-size:12px;">已生成 ${count} 条</span>
+              <span class="gene-tag candidate">candidate</span>
+            </div>
+          </div>
+        `;
+      }
+      container.innerHTML = html;
+    }
+    
+    function renderTimeline(events) {
+      const container = document.getElementById('timeline');
+      if (!events?.length) {
+        container.innerHTML = '<div style="color:#666;">暂无进化记录</div>';
+        return;
+      }
+      
+      const sorted = [...events].sort((a,b) => new Date(b.timestamp) - new Date(a.timestamp)).slice(0, 10);
+      let html = '';
+      for (const e of sorted) {
+        const time = new Date(e.timestamp).toLocaleString('zh-CN');
+        html += `
+          <div class="timeline-item">
+            <div class="timeline-intent">${e.intent || 'evolve'}</div>
+            <div class="timeline-gene">${e.gene_id || e.id}</div>
+            <div class="timeline-result">${e.outcome?.status || 'pending'}</div>
+            <div class="timeline-time">${time}</div>
+          </div>
+        `;
+      }
+      container.innerHTML = html;
+    }
+    
+    function renderStream(log) {
+      const container = document.getElementById('stream');
+      const latest = [...log].sort((a,b) => new Date(b.timestamp) - new Date(a.timestamp)).slice(0, 5);
+      
+      if (!latest.length) {
+        container.innerHTML = '<div style="color:#666;">暂无内容</div>';
+        return;
+      }
+      
+      let html = '';
+      for (const l of latest) {
+        const info = IP_MAP[l.gene_id] || { icon: '❓', name: l.ip_name || l.gene_id };
+        html += `
+          <div class="stream-item">
+            <div class="stream-header">
+              <span class="stream-ip">${info.icon} ${info.name}</span>
+              <span class="stream-score">${(l.engagement_score || 0).toFixed(2)}</span>
+            </div>
+            <div class="stream-content">${l.content || ''}</div>
+          </div>
+        `;
+      }
+      container.innerHTML = html;
+    }
+    
+    init();
+  </script>
+</body>
+</html>

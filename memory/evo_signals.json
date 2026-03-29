@@ -1,0 +1,70 @@
+{
+  "signals": [
+    {
+      "id": "signal_001",
+      "timestamp": "2026-03-28T21:32:00+08:00",
+      "source": "simulated_feedback",
+      "type": "engagement",
+      "content_id": "gene_ip_xiao_zhan_style",
+      "content_text": "🗡️ 藏锋隐鞘，江湖路远。今日《藏海传》新预告发布...",
+      "feedback": {
+        "likes": 15420,
+        "shares": 3280,
+        "comments": 892,
+        "sentiment": "positive",
+        "top_comments": [
+          "哥哥太帅了！",
+          "藏海传什么时候播？",
+          "国风美男我爱了"
+        ]
+      },
+      "engagement_score": 8.7
+    },
+    {
+      "id": "signal_002",
+      "timestamp": "2026-03-28T21:32:30+08:00",
+      "source": "simulated_feedback",
+      "type": "engagement",
+      "content_id": "gene_ip_pikachu_style",
+      "content_text": "⚡ 赛博朋克觉醒版皮卡丘...",
+      "feedback": {
+        "likes": 28750,
+        "shares": 8950,
+        "comments": 1542,
+        "sentiment": "very_positive",
+        "top_comments": [
+          "太帅了！",
+          "想要赛博皮卡丘手办",
+          "宝可梦30周年太燃了"
+        ]
+      },
+      "engagement_score": 9.2
+    },
+    {
+      "id": "signal_003",
+      "timestamp": "2026-03-28T21:33:00+08:00",
+      "source": "simulated_feedback",
+      "type": "engagement",
+      "content_id": "gene_ip_meme_caijukun_style",
+      "content_text": "🎤 震惊！蔡徐坤演唱会官宣...",
+      "feedback": {
+        "likes": 12340,
+        "shares": 5670,
+        "comments": 3210,
+        "sentiment": "mixed",
+        "top_comments": [
+          "哈哈哈笑死",
+          "刀盾是什么哈哈",
+          "坤坤实惨被恶搞"
+        ]
+      },
+      "engagement_score": 7.8
+    }
+  ],
+  "summary": {
+    "total_engagement": 82044,
+    "avg_sentiment": "positive",
+    "best_performer": "gene_ip_pikachu_style",
+    "evolution_recommendation": "pikachu_gene_success - 赛博朋克风格用户反馈最佳，建议进化此方向"
+  }
+}

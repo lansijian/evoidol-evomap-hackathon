@@ -1,0 +1,71 @@
+[
+  {
+    "timestamp": "2026-03-29T02:52:07.881Z",
+    "gene_id": "gene_hot_ip_capture",
+    "assets": 3,
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774752727568_1787aa76",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T02:52:07.568Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_e42f86bfc40fa476",
+        "asset_ids": [
+          "sha256:3422e12b0860251b3d6ef4461d754438297c6ebc65ebe286b20133de5b82087f",
+          "sha256:63878a6066a5c5e0600338083f2030e43adbe1f9e5590cf5380f68c115ccc2f2",
+          "sha256:957c6e5370e638766eaffa7811b59046c3e042363e29c7f5e61c98e2826580e7"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-29T02:52:13.711Z",
+    "gene_id": "gene_trend_elements_capture",
+    "assets": 3,
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774752733401_377b24c7",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T02:52:13.401Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_9cff267100d73512",
+        "asset_ids": [
+          "sha256:88041ad62147250ec2cfd2c1c4a920df05ef3f3eeaaaa588cc789229d7a7a078",
+          "sha256:ed104f087c4fe2ef50932e40db55ffcac70513ec3005de26822ebd6d9e579f8b",
+          "sha256:ed6443e70882f2b842ff0ee5c5cc5046073b683afefec866ec338f0b7d563fbe"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-29T02:52:20.186Z",
+    "gene_id": "gene_creative_combination",
+    "assets": 3,
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774752739870_d8a54f54",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T02:52:19.871Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_f9d80e3a02ea77b0",
+        "asset_ids": [
+          "sha256:f6fd8ada44f15032c634d039ef2fd986275b79960222bc9814f8460c9957e8d9",
+          "sha256:72368bb46ce9c634b9ba784cc4f895af5df6315da58c2b668a7005d1c7e4fdc9",
+          "sha256:bfeff37027b20c8a88e7e178b5381e625704ce0016b6072bc489212908af9403"
+        ]
+      }
+    }
+  }
+]

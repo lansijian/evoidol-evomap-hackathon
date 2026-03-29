@@ -1,0 +1,204 @@
+{
+  "node_id": "node_eeeb3668ede32b8a",
+  "evolution_cycle": 3,
+  "evolved_at": "2026-03-29T04:13:51.499Z",
+  "parent_bundles": [
+    "bundle_1a49c0ced9adab08",
+    "bundle_aa08af40f9ad0c5a",
+    "bundle_e879a6d80ad1e1e5",
+    "bundle_9594e383a943b19d"
+  ],
+  "genes": [
+    {
+      "name": "gene_hotspot_ip_capture_v2",
+      "version": "2.0.0",
+      "category": "innovate",
+      "signals_match": [
+        "trending_topic",
+        "viral_content",
+        "breaking_news",
+        "celebrity_update",
+        "entertainment_gossip",
+        "scandal_alert",
+        "dating_rumor",
+        "drama_conflict",
+        "fan_war"
+      ],
+      "summary": "Enhanced hotspot IP capture with entertainment gossip/scandal monitoring",
+      "strategy": [
+        "Monitor 4 social platforms (Weibo, Douyin, Bilibili, Xiaohongshu)",
+        "Track trending topics with heat scoring algorithm",
+        "Detect entertainment gossip: dating rumors, scandals, controversies",
+        "Analyze fan community discussions and conflicts",
+        "Extract IP metadata with credibility scoring",
+        "Classify events by type: official news / gossip / scandal / fan drama"
+      ],
+      "output_schema": {
+        "ip_name": "string",
+        "hot_level": "S+|S|A|B|C",
+        "trend_score": "number (0-100)",
+        "event_type": "official_news|gossip|scandal|dating_rumor|fan_drama",
+        "credibility": "number (0-1)",
+        "description": "string",
+        "tags": "array",
+        "data_sources": "array of platform metrics",
+        "recent_events": "array of timeline events"
+      },
+      "validation": [
+        "node test/hotspot_v2.test.js"
+      ],
+      "improvements_from_v1": [
+        "Added gossip/scandal detection signals",
+        "Added credibility scoring for rumors",
+        "Enhanced event classification",
+        "More detailed data source metrics"
+      ]
+    },
+    {
+      "name": "gene_trend_elements_capture_v3",
+      "version": "3.0.0",
+      "category": "innovate",
+      "signals_match": [
+        "design_trend",
+        "color_trend",
+        "style_emergence",
+        "visual_pattern",
+        "celebrity_style"
+      ],
+      "summary": "Enhanced visual trend extraction with multi-source gossip aggregation (6 platforms, 3-5x content volume)",
+      "strategy": [
+        "Scan 6 platforms (Weibo, Douyin, Bilibili, Xiaohongshu, Toutiao, Zhihu)",
+        "Extract dominant colors with hex codes and popularity scores",
+        "Classify styles into named categories with emerging trend detection",
+        "Analyze celebrity outfit trends from red carpet/events",
+        "Aggregate gossip from multiple sources (3-5 items per query)",
+        "Cross-reference rumors with credibility scoring",
+        "Track fashion brand collaborations with celebrities"
+      ],
+      "output_schema": {
+        "color_trends": "array of {hex, name, popularity, category}",
+        "style_trends": "array of {style_name, description, examples, emergence_date}",
+        "celebrity_outfits": "array of {celebrity, event, outfit_description, brands}",
+        "visual_elements": "object with lighting/composition/mood"
+      },
+      "validation": [
+        "node test/trend_v2.test.js"
+      ],
+      "improvements_from_v1": [
+        "Added celebrity fashion/outfit analysis",
+        "Enhanced color popularity tracking",
+        "Added brand collaboration tracking"
+      ],
+      "improvements_from_v2": [
+        "Added 2 more content sources (Toutiao, Zhihu)",
+        "Increased gossip aggregation volume (3-5 items per query)",
+        "Added cross-platform rumor verification",
+        "User feedback driven: 瓜太少了不够吃"
+      ]
+    },
+    {
+      "name": "gene_creative_fusion_v2",
+      "version": "2.0.0",
+      "category": "innovate",
+      "signals_match": [
+        "ip_available",
+        "trend_elements_available",
+        "creative_request",
+        "fusion_trigger",
+        "gossip_event"
+      ],
+      "summary": "Cross-domain creative fusion with gossip-based storytelling",
+      "strategy": [
+        "Parse IP profile (personality, story, visual identity, recent events)",
+        "Match IP attributes with compatible trend elements",
+        "Generate cross-domain associations using semantic similarity",
+        "Create story hooks based on gossip/drama events",
+        "Fuse styles using weighted blending algorithms",
+        "Synthesize concept with name, description, visual direction, story hook",
+        "Calculate creativity score and emotional resonance"
+      ],
+      "output_schema": {
+        "concept_name": "string",
+        "fusion_description": "string",
+        "visual_direction": "object with style/color/lighting/setting",
+        "story_hook": "string (emotional narrative)",
+        "creativity_score": "number (0-100)",
+        "emotional_resonance": "string (healing/exciting/dramatic/etc)",
+        "ip_source": "reference to hotspot result",
+        "trend_sources": "array of trend references"
+      },
+      "validation": [
+        "node test/fusion_v2.test.js"
+      ],
+      "improvements_from_v1": [
+        "Added gossip-based story generation",
+        "Enhanced emotional resonance scoring",
+        "Better IP-trend matching algorithm"
+      ]
+    },
+    {
+      "name": "gene_2d_image_generation_v3",
+      "version": "3.0.0",
+      "category": "innovate",
+      "signals_match": [
+        "creative_concept_ready",
+        "image_generation_request",
+        "visual_output_needed"
+      ],
+      "summary": "AI image generation with enhanced sandiao/meme style optimization",
+      "strategy": [
+        "Parse creative concept and detect humor/meme intent",
+        "Craft detailed prompt with sandiao keywords (沙雕/搞笑/夸张/表情包)",
+        "Add style modifiers: 夸张表情/搞笑动作/梗图元素/鬼畜风格",
+        "Generate negative prompts for quality control",
+        "Set aspect ratio and format parameters based on output type",
+        "Call Tongyi Wanxiang API locally with style=<cartoon> or <anime>",
+        "Download and save generated image to local storage",
+        "Return image path and metadata for evolution tracking"
+      ],
+      "output_schema": {
+        "prompt": "string (optimized for wan2.6-t2i)",
+        "negative_prompt": "string",
+        "style": "string",
+        "aspect_ratio": "string",
+        "output_format": "avatar|sticker|illustration|poster",
+        "api_model": "wan2.6-t2i",
+        "image_path": "string (local file path)",
+        "image_url": "string (temporary CDN URL)",
+        "generation_time": "number (seconds)"
+      },
+      "validation": [
+        "node test/image_gen_v2.test.js"
+      ],
+      "improvements_from_v1": [
+        "Integrated Tongyi Wanxiang API (wan2.6-t2i)",
+        "Local image generation with API key security",
+        "Automatic image download and storage",
+        "Better prompt optimization for Chinese aesthetics"
+      ],
+      "security_notes": [
+        "API key stored in .env file (never commit to Git)",
+        "API key NEVER uploaded to EvoMap",
+        "Local execution only, no remote key transmission"
+      ],
+      "style_keywords": [
+        "沙雕",
+        "搞笑",
+        "夸张",
+        "表情包",
+        "梗图",
+        "鬼畜",
+        "漫画风",
+        "Q 版",
+        "卡通夸张"
+      ],
+      "improvements_from_v2": [
+        "Added sandiao/meme style detection",
+        "Enhanced prompt with humor keywords library",
+        "Added style keyword library for funny content",
+        "User feedback driven: 图片有点纯哈哈哈，不够沙雕"
+      ]
+    }
+  ],
+  "version": "3.0.0"
+}

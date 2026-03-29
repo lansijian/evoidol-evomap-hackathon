@@ -1,0 +1,34 @@
+{
+  "color_trends": [
+    {"hex": "#E8D5C4", "name": "暖杏色", "popularity": 94, "category": "skin_tone"},
+    {"hex": "#4A5568", "name": "深空灰", "popularity": 89, "category": "neutral"},
+    {"hex": "#C5A880", "name": "香槟金", "popularity": 87, "category": "accent"},
+    {"hex": "#2D3748", "name": "午夜蓝", "popularity": 85, "category": "deep_tone"}
+  ],
+  "style_trends": [
+    {
+      "style_name": "温柔男友风",
+      "description": "柔和光线 + 浅色系穿搭 + 亲和力表情",
+      "examples": ["针织开衫", "白衬衫", "米色大衣"],
+      "emergence_date": "2026-02"
+    },
+    {
+      "style_name": "新中式美学",
+      "description": "传统元素现代化演绎，立领/盘扣/水墨元素",
+      "examples": ["改良汉服", "中式立领西装", "水墨印花"],
+      "emergence_date": "2026-01"
+    },
+    {
+      "style_name": "极简高级感",
+      "description": "干净利落剪裁，低饱和度配色，质感面料",
+      "examples": ["纯色高领毛衣", "廓形西装", "简约配饰"],
+      "emergence_date": "2026-03"
+    }
+  ],
+  "visual_elements": {
+    "lighting": ["柔光侧逆光", "暖色调环境光", "眼神光突出"],
+    "composition": ["三分法构图", "浅景深虚化", "中近景人像"],
+    "mood": ["温暖治愈", "沉稳内敛", "阳光清爽"]
+  },
+  "captured_at": "2026-03-29T03:38:00Z"
+}

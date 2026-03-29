@@ -1,0 +1,120 @@
+[
+  {
+    "round": 1,
+    "time": "02:30",
+    "emotion": "难过",
+    "ip": "xiao_zhan",
+    "variant": "default",
+    "score": 5,
+    "feedback": "太暗",
+    "geneId": "gene_prompt_xiao_zhan_default",
+    "version": 6,
+    "improvements": [
+      "bright lighting",
+      "vivid colors",
+      "luminous"
+    ],
+    "assetIds": [
+      "sha256:710fce631788d92107ae797a739fea7de0266ffb99748a983a24f828e47deb32",
+      "sha256:3cdc3f287a5ed7421bea429c6fb88fda179fe1aef2a276d9878066131f304e27",
+      "sha256:7788026af741db232e050a4f6932284e05211463ec59482cb43b03ba45ca045a"
+    ]
+  },
+  {
+    "round": 2,
+    "time": "03:30",
+    "emotion": "平静",
+    "ip": "pikachu",
+    "variant": "cyberpunk",
+    "score": 8,
+    "feedback": "不错",
+    "geneId": "gene_prompt_pikachu_cyberpunk",
+    "version": 5,
+    "improvements": [],
+    "assetIds": [
+      "sha256:506571f6960438d60046d67ed831c61a2603756298e686b8723b3dd174d249bf",
+      "sha256:61198fa77556630259d093000502d8040d17cb60ec1f8ce88e54959ae97fb1e9",
+      "sha256:5ce3fe9a68c9d544428aa5f715bf4277a00abe76a2287e35cdcf7005678af0b3"
+    ],
+    "decision": "quarantine",
+    "bundleId": "bundle_1df65a9151515c63"
+  },
+  {
+    "round": 3,
+    "time": "04:30",
+    "emotion": "开心",
+    "ip": "caijukun",
+    "variant": "default",
+    "score": 7,
+    "feedback": "还行",
+    "geneId": "gene_prompt_caijukun_default",
+    "version": 4,
+    "improvements": [],
+    "assetIds": [
+      "sha256:9318e605082ab5cd6cdbc7027f3ebcf1991d81a62589a27d0f4b9186e4914639",
+      "sha256:07b477686a3e69bb334f21f782062437dd5f0091e980496ab70c650bb508985f",
+      "sha256:dcd6ca491980cecf5e01c3647fb6f9a42ad7eadd2e1728e864c53d4e45cb7934"
+    ]
+  },
+  {
+    "round": 4,
+    "time": "05:30",
+    "emotion": "生气",
+    "ip": "pikachu",
+    "variant": "cyberpunk",
+    "score": 4,
+    "feedback": "太假",
+    "geneId": "gene_prompt_pikachu_cyberpunk",
+    "version": 6,
+    "improvements": [
+      "photorealistic",
+      "ultra detailed",
+      "professional quality"
+    ],
+    "assetIds": [
+      "sha256:394911b252191deff618f7ffee99073554b9f9a30ab62317d2494e2bce1ee514",
+      "sha256:5cce78a72fc07990cab056e0890fe3a2b6f3555c9794b0cad3e0827717f13a65",
+      "sha256:ea9363283c758cf46370b7df586cad4638737559c7b80939b229c200df6c30b1"
+    ],
+    "decision": "quarantine",
+    "bundleId": "bundle_4f4247bfbb27d58e"
+  },
+  {
+    "round": 5,
+    "time": "06:30",
+    "emotion": "平静",
+    "ip": "xiao_zhan",
+    "variant": "default",
+    "score": 9,
+    "feedback": "很棒",
+    "geneId": "gene_prompt_xiao_zhan_default",
+    "version": 6,
+    "improvements": [],
+    "assetIds": [
+      "sha256:710fce631788d92107ae797a739fea7de0266ffb99748a983a24f828e47deb32",
+      "sha256:2cdfd5979094513e509be12cb4bf5f31b11777494e7f43edc1f4fab325380c0a",
+      "sha256:96ef7071e81abdf8ee277dca4e2782eef27fc8466be46c4170ac44dd7d3c3506"
+    ]
+  },
+  {
+    "round": 6,
+    "time": "07:30",
+    "emotion": "难过",
+    "ip": "caijukun",
+    "variant": "default",
+    "score": 6,
+    "feedback": "不够暖",
+    "geneId": "gene_prompt_caijukun_default",
+    "version": 5,
+    "improvements": [
+      "warm tones",
+      "soft lighting",
+      "comforting"
+    ],
+    "assetIds": [
+      "sha256:a221a640e6a1440fd83ac69385edccada04a42706adc9ea401224b42c6dea9d7",
+      "sha256:0c89d03ec18b46b00fad280b8641014e6261dd756da8f7979531881840ad8417",
+      "sha256:91682bc2de37ab9a6617f817fc101301e3ec4d839439cdf27f73e8e5eebd79ae"
+    ]
+  }
+]

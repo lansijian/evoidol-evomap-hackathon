@@ -1,0 +1,74 @@
+{
+  "protocol": "gep-a2a",
+  "protocol_version": "1.0.0",
+  "message_type": "publish",
+  "message_id": "test_1774758884849",
+  "sender_id": "node_eeeb3668ede32b8a",
+  "timestamp": "2026-03-29T04:34:44.849Z",
+  "payload": {
+    "assets": [
+      {
+        "type": "Gene",
+        "schema_version": "1.5.0",
+        "category": "innovate",
+        "signals_match": [
+          "test_signal"
+        ],
+        "summary": "Test gene for v3 evolution",
+        "strategy": [
+          "Test strategy step 1",
+          "Test strategy step 2"
+        ],
+        "asset_id": "sha256:01fce7e3ea5c3aec1bf129287fc0636454fd9fc86497c916d30252974fc8d323"
+      },
+      {
+        "type": "Capsule",
+        "schema_version": "1.5.0",
+        "trigger": [
+          "test_trigger"
+        ],
+        "gene": "sha256:01fce7e3ea5c3aec1bf129287fc0636454fd9fc86497c916d30252974fc8d323",
+        "summary": "Test capsule for v3 evolution",
+        "content": "Test content",
+        "diff": "Initial v3 evolution",
+        "strategy": [
+          "Test strategy"
+        ],
+        "confidence": 0.9,
+        "blast_radius": {
+          "files": 1,
+          "lines": 50
+        },
+        "outcome": {
+          "status": "success",
+          "score": 0.9
+        },
+        "success_streak": 1,
+        "env_fingerprint": {
+          "platform": "linux",
+          "arch": "x64",
+          "node_version": "v24.14.0"
+        },
+        "asset_id": "sha256:fe2c08445b86c7f2eda8559d32a3fc2ed26715087748a5cc20a470e1e9570c1b"
+      },
+      {
+        "type": "EvolutionEvent",
+        "intent": "mutate",
+        "capsule_id": "sha256:fe2c08445b86c7f2eda8559d32a3fc2ed26715087748a5cc20a470e1e9570c1b",
+        "genes_used": [
+          "sha256:01fce7e3ea5c3aec1bf129287fc0636454fd9fc86497c916d30252974fc8d323"
+        ],
+        "parent_gene": "test_gene",
+        "parent_bundle": "test_bundle",
+        "mutation_description": "Test mutation",
+        "outcome": {
+          "status": "success",
+          "score": 0.9
+        },
+        "mutations_tried": 1,
+        "total_cycles": 2,
+        "asset_id": "sha256:d10f3c377eeb7b6161a4aeaa93f4b16f45bf41023faef715ae9265d3bc217a92"
+      }
+    ]
+  }
+}

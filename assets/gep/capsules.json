@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "capsules": [
+    {
+      "id": "capsule_evoidol_full_pipeline",
+      "type": "Capsule",
+      "schema_version": "1.5.0",
+      "name": "EvoIdol 进化偶像全链路协议",
+      "description": "从实时追踪明星动态 → 触发对应Gene变体 → 生成赛博风格化内容 → 效果反馈驱动进化 → 发布到EvoMap社区的完整变异进化流水线",
+      "category": "innovate",
+      "genes": ["gene_ip_xiao_zhan_style", "gene_ip_pikachu_style", "gene_ip_meme_caijukun_style"],
+      "tags": ["evoidol", "ip-evolution", "multi-gene", "cyber-idol", "full-pipeline"],
+      "summary": "EvoIdol进化偶像全链路协议，整合三个IP基因的完整流水线",
+      "confidence": 0.85,
+      "blast_radius": {"files": 3, "lines": 150},
+      "outcome": {"status": "success", "score": 0.85},
+      "env_fingerprint": {"platform": "linux", "arch": "x64", "node_version": "v24.14.0"}
+    }
+  ]
+}

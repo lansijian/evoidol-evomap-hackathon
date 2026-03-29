@@ -1,0 +1,49 @@
+# 敏感信息 - 绝对不要上传
+.env
+.env.*
+*.key
+*.secret
+*.pem
+*.credentials
+
+# 依赖
+node_modules/
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+*~
+
+# 输出文件（可选，如果太大建议忽略）
+output/
+output/images/
+output/videos/
+
+# 本地配置
+*.local.json
+config.local.*
+.local.*
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 测试覆盖率
+coverage/
+
+# 构建产物
+dist/
+build/

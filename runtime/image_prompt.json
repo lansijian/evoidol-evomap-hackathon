@@ -1,0 +1,16 @@
+{
+  "prompt": "Chinese handsome young man actor, gentle warm smile, looking at camera with affection, wearing cream white modified Chinese mandarin collar shirt with light grey blazer, soft afternoon sunlight from side creating warm glow on face, standing in traditional Chinese courtyard with blurred bamboo background, shallow depth of field, natural relaxed pose with one hand in pocket, warm apricot and champagne gold color palette, healing atmosphere, boyfriend vibe, photorealistic portrait, 8k quality, professional photography --ar 3:4 --style raw",
+  "negative_prompt": "ugly, deformed, noisy, blurry, distorted, out of focus, bad anatomy, extra limbs, poorly drawn hands, poorly drawn face, mutation, mutated, extra fingers, bad proportions, missing arms, missing legs, extra legs, extra arms, fused fingers, too many fingers, long neck, username, watermark, signature, text, logo, cartoon, anime, 3d, illustration",
+  "style": "photorealistic portrait with warm cinematic lighting",
+  "aspect_ratio": "3:4",
+  "output_format": "avatar_sticker_set",
+  "concept_source": "creative_concept.json",
+  "generated_at": "2026-03-29T03:40:00Z",
+  "estimated_tokens": 180,
+  "model_recommendation": "wanx2.1 or midjourney v6",
+  "variations": [
+    "close-up face portrait (1:1)",
+    "half body shot (3:4)",
+    "full body casual pose (9:16)"
+  ]
+}

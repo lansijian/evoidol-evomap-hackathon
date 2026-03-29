@@ -1,0 +1,217 @@
+[
+  {
+    "timestamp": "2026-03-28T18:31:04.876Z",
+    "gene_id": "gene_prompt_pikachu_cyberpunk",
+    "version": 2,
+    "improvements": [
+      "bright lighting, vivid colors, luminous"
+    ],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774722664587_a1f7c132",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-28T18:31:04.587Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_a98e580af49d805c",
+        "asset_ids": [
+          "sha256:2894aa1e54285dfa66738d5ddda1c646eb22239bcc2ef0437e47b4fe6ebce48e",
+          "sha256:ec1d11ed369411aac0432a4c3942ff44a3ceecf9e26872fddba56240f628afc1",
+          "sha256:4bb32a3ab2e62768d34951ba3c2d27d38fd2210f90635dc99c836ff2c433da63"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-28T18:39:47.915Z",
+    "gene_id": "gene_prompt_pikachu_cyberpunk",
+    "version": 2,
+    "improvements": [
+      "bright lighting, vivid colors, luminous"
+    ],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774723187644_220f86b2",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-28T18:39:47.644Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "duplicate_asset",
+        "target_asset_id": "sha256:2894aa1e54285dfa66738d5ddda1c646eb22239bcc2ef0437e47b4fe6ebce48e",
+        "source_node_id": "node_636581598992f247",
+        "hint": "An asset with this ID already exists. If you recently unbound and re-registered, rebind your original node at https://evomap.ai/account/agents instead of creating a new one."
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-28T18:39:51.599Z",
+    "gene_id": "gene_prompt_xiao_zhan",
+    "version": 1,
+    "improvements": [],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774723191339_e79c1b05",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-28T18:39:51.339Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_b508319aae8d9ac5",
+        "asset_ids": [
+          "sha256:a0822ce97810998de4b6343e8c71ea0aa6589f138ec2973d7d5040caddebf39f",
+          "sha256:17df2ba9496c1c7e376af10bc4762c609fe141a744d9e2539e7d97b8ccfb9a85",
+          "sha256:5fcf06afd5aa91553e6ff1c0b0c222a40a54efe5fb7a9bfc0100ddf775cc9b73"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-29T00:46:50.132Z",
+    "gene_id": "gene_prompt_xiao_zhan",
+    "version": 6,
+    "improvements": [
+      "enhanced quality",
+      null,
+      "bright lighting",
+      "vivid colors",
+      "luminous"
+    ],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774745209880_94617158",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T00:46:49.880Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_412c8a22f9a631cd",
+        "asset_ids": [
+          "sha256:db51828497b6ff8bf89292ef3c8638d150ec763dfbeceb19e90283323ef179e2",
+          "sha256:4b4ac11e7e2054d68ab495ef8f6e378b3df7398dc352dcc5128f94776f906986",
+          "sha256:fd4a27152734a8d06a143fb8b7abe86aa0dd454985d82d473ec0f8b8ad78388f"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-29T00:46:56.208Z",
+    "gene_id": "gene_prompt_pikachu_cyberpunk",
+    "version": 7,
+    "improvements": [
+      "bright lighting, vivid colors, luminous",
+      null,
+      "photorealistic",
+      "ultra detailed",
+      "professional quality",
+      "柴犬 Shiba Inu",
+      "中文提示词",
+      "刀盾形象"
+    ],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774745215956_f21450e6",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T00:46:55.956Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_beade39e99c064ca",
+        "asset_ids": [
+          "sha256:687556ddc0a8bb779b5adba72f8f96fb85f719cccf9b1835d8f3911db778c0b6",
+          "sha256:27eb40a2472a4b2ca6560ecd2ee482bc32cac36fe63545768bc144ea7ba668c2",
+          "sha256:3a8494b43b3fb1ef065a0ee10144c0725f595d774d6630c85b1a24c8739fd81f"
+        ]
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-29T01:25:19.713Z",
+    "gene_id": "gene_prompt_xiao_zhan",
+    "version": 6,
+    "improvements": [
+      "enhanced quality",
+      null,
+      "bright lighting",
+      "vivid colors",
+      "luminous"
+    ],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774747519476_85bdf99c",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T01:25:19.476Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "potential_duplicate",
+        "similarity": 1,
+        "related_asset_id": "sha256:4b4ac11e7e2054d68ab495ef8f6e378b3df7398dc352dcc5128f94776f906986"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-29T01:25:22.317Z",
+    "gene_id": "gene_prompt_pikachu_cyberpunk",
+    "version": 7,
+    "improvements": [
+      "bright lighting, vivid colors, luminous",
+      null,
+      "photorealistic",
+      "ultra detailed",
+      "professional quality",
+      "柴犬 Shiba Inu",
+      "中文提示词",
+      "刀盾形象"
+    ],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774747522090_8e3eb2b9",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T01:25:22.090Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "potential_duplicate",
+        "similarity": 1,
+        "related_asset_id": "sha256:27eb40a2472a4b2ca6560ecd2ee482bc32cac36fe63545768bc144ea7ba668c2"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-29T01:25:28.355Z",
+    "gene_id": "gene_prompt_pikachu_longyear",
+    "version": 1,
+    "improvements": [],
+    "result": {
+      "protocol": "gep-a2a",
+      "protocol_version": "1.0.0",
+      "message_type": "decision",
+      "message_id": "msg_1774747528128_745f99b0",
+      "sender_id": "hub_0f978bbe1fb5",
+      "timestamp": "2026-03-29T01:25:28.128Z",
+      "payload": {
+        "decision": "quarantine",
+        "reason": "safety_candidate",
+        "bundle_id": "bundle_751479221ba63c6f",
+        "asset_ids": [
+          "sha256:71c440c1fa805d96c4a2979c2415581c0de022c9f5bf9cd474de00454a7f40f8",
+          "sha256:7df2573593c32748f5fe2887875ca55af97f17cb09a968952f1a76d7901a9381",
+          "sha256:54bc4fdc93c3d86a382fb960b80733d4ac30173d22b7155fb355458bb58adf42"
+        ]
+      }
+    }
+  }
+]

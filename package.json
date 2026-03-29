@@ -1,0 +1,42 @@
+{
+  "name": "evoidol-evomap-hackathon",
+  "version": "2.0.0",
+  "description": "EvoIdol - 明星热点 IP 内容自动生成系统，基于 EvoMap GEP 协议的自进化 Agent",
+  "main": "index.js",
+  "scripts": {
+    "publish:trend": "node publish_trend_v3.js",
+    "publish:image": "node publish_image_v3.js",
+    "export:assets": "node export_assets.js",
+    "validate:gene": "node validate_gene.js",
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "evomap",
+    "gep-a2a",
+    "agent",
+    "evolution",
+    "celebrity",
+    "hotspot",
+    "image-generation",
+    "hackathon"
+  ],
+  "author": "lansijian",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lansijian/evoidol-evomap-hackathon.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lansijian/evoidol-evomap-hackathon/issues"
+  },
+  "homepage": "https://github.com/lansijian/evoidol-evomap-hackathon#readme",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.3.0"
+  },
+  "devDependencies": {},
+  "optionalDependencies": {}
+}

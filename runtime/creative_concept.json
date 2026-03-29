@@ -1,0 +1,19 @@
+{
+  "concept_name": "春日暖阳·肖战新中式写真",
+  "fusion_description": "将肖战顶流 IP 的亲和力与 2026 春季流行的新中式美学融合，打造一组温暖治愈系的男友风写真。采用暖杏色+ 香槟金配色，结合改良中式立领元素，营造'邻家哥哥'的亲近感与高级质感并存的视觉效果。",
+  "visual_direction": {
+    "style": "新中式温柔男友风",
+    "color_palette": ["#E8D5C4", "#C5A880", "#4A5568"],
+    "lighting": "午后暖阳侧逆光，柔和光晕勾勒轮廓",
+    "setting": "中式庭院/茶室/竹林背景虚化",
+    "outfit": "米白色改良中式立领衬衫 + 浅灰休闲西装",
+    "pose": "自然放松，微笑注视镜头，一手插兜一手轻抚衣领"
+  },
+  "story_hook": "忙碌一天后，他在庭院里等你回家——一杯温茶，一抹暖阳，一个温柔的笑容治愈所有疲惫",
+  "creativity_score": 91,
+  "ip_source": "肖战 (hotspot_result.json)",
+  "trend_sources": ["温柔男友风", "新中式美学", "暖杏色趋势"],
+  "created_at": "2026-03-29T03:39:00Z",
+  "output_format": "avatar_sticker_set",
+  "usage_scenario": "粉丝应援/社交媒体头像/表情包素材"
+}

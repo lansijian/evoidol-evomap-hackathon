@@ -1,0 +1,377 @@
+[
+  {
+    "timestamp": "2026-03-28T21:30:00+08:00",
+    "step": 5,
+    "phase": "content_generation",
+    "genes_used": [
+      "gene_ip_xiao_zhan_style",
+      "gene_ip_pikachu_style",
+      "gene_ip_meme_caijukun_style"
+    ],
+    "search_results": {
+      "xiao_zhan": {
+        "query": "肖战 最新动态 2026",
+        "top_news": [
+          "《藏海传》发布首支预告，肖战饰演藏海",
+          "新剧《藏海传》2026年3月27日发布首支预告和海报",
+          "肖战以国风侠客造型亮相，引发热议"
+        ]
+      },
+      "pikachu": {
+        "query": "皮卡丘 最新 2026",
+        "top_news": [
+          "宝可梦30周年纪念，2026年2月27日迎来30周年",
+          "乐高与宝可梦官宣合作，2026年推出积木套装",
+          "《宝可梦》30周年大庆，初代皮卡丘现身"
+        ]
+      },
+      "caijukun": {
+        "query": "蔡徐坤 最新 2026",
+        "top_news": [
+          "蔡徐坤2023世界巡回演唱会官宣",
+          "蔡徐坤线上演唱会定档2月26日晚8点",
+          "蔡徐坤出席第26届东方风云榜音乐盛典"
+        ]
+      }
+    },
+    "generated_contents": [
+      {
+        "gene_id": "gene_ip_xiao_zhan_style",
+        "topic": "藏海传新预告发布",
+        "content": "🗡️ 藏锋隐鞘，江湖路远。今日《藏海传》新预告发布，吾以藏海之名，持剑立于江湖之巅。红衣猎猎，墨发飞扬。国风侠客姿容初现，世人皆叹：此乃古装美男也！#藏海传 #国风武侠",
+        "style": "国风武侠",
+        "length": 85,
+        "hashtags": [
+          "#藏海传",
+          "#国风武侠"
+        ]
+      },
+      {
+        "gene_id": "gene_ip_pikachu_style",
+        "variant": "赛博朋克觉醒版",
+        "topic": "宝可梦30周年",
+        "content": "⚡ 赛博朋克觉醒版皮卡丘：全身披覆霓虹装甲，尾巴进化为能量光剑，电气袋升级为量子反应堆！眼中闪烁蓝色数据流，开口便是：\"Gotta Generate 'Em All\"——在赛博世界，我是唯一的传奇训练师。30周年，觉醒！#宝可梦30周年 #赛博皮卡丘",
+        "style": "赛博朋克变体",
+        "length": 98,
+        "hashtags": [
+          "#宝可梦30周年",
+          "#赛博皮卡丘"
+        ]
+      },
+      {
+        "gene_id": "gene_ip_meme_caijukun_style",
+        "topic": "蔡徐坤演唱会官宣",
+        "content": "🎤 震惊！蔡徐坤演唱会官宣，全网ikun疯狂抢票，坤坤却发文：\"哥要开唱了，你们的票准备好了吗？不过我的刀盾已经饥渴难耐了！\" 网友：这是要把演唱会变成大型打篮球现场？坤坤：篮球是认真的，音乐也是认真的！#蔡徐坤演唱会 #坤式幽默",
+        "style": "沙雕恶搞",
+        "length": 92,
+        "hashtags": [
+          "#蔡徐坤演唱会",
+          "#坤式幽默"
+        ]
+      }
+    ]
+  },
+  {
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "ip_name": "肖战",
+    "content": "【肖战动态】《藏海传》是一部由人气明星肖战主演的影视剧,将与今年与大家见面,目前已经发布了最新剧照,这部剧中我们 | 据官方数据显示由肖战\n主演的电视剧《藏海传》获得2025全网剧集正片播放冠军、2025电视剧正片播放 | 肖战沉浸式演绎藏海\n未来期待挑战更多元的角色\n特别声明:以上文章内容仅代表作者本人观点,不代表新浪网",
+    "engagement_score": 0.81,
+    "timestamp": "2026-03-28T17:09:45.798Z",
+    "search_source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_pikachu_style",
+    "ip_name": "皮卡丘",
+    "content": "【皮卡丘动态】为纪念旗下标志性ip《宝可梦》(pokémon)系列诞生30周年,株式会社宝可梦(the\npokém | 宝可梦日本官方X账号发布30周年纪念动画,以初代圆润造型的皮卡丘为主角:它跑向背景抱起精灵球,触发历 | 据日本媒体game*spark消息,《宝可梦》官方品牌账号正式宣布:自1996年初代作品《宝可梦:红",
+    "engagement_score": 0.92,
+    "timestamp": "2026-03-28T17:09:45.923Z",
+    "search_source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_meme_caijukun_style",
+    "ip_name": "蔡徐坤",
+    "content": "【蔡徐坤动态】蔡徐坤同名新专辑《KUN》2月6日零点上线\n特别声明:以上文章内容仅代表作者本人观点,不代表新浪网观 | 蔡徐坤筹备两年的新专辑《KUN》将于2026年1月23日正式开启预约,这一消息通过其个人及工作室全平 | 蔡徐坤筹备两年的新专辑《KUN》将于2026年1月23日正式开启预约,这一消息通过其个人及工作室全平",
+    "engagement_score": 0.71,
+    "timestamp": "2026-03-28T17:09:46.031Z",
+    "search_source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "ip_name": "肖战",
+    "content": "【肖战】",
+    "engagement_score": null,
+    "timestamp": "2026-03-28T17:32:14.856Z",
+    "source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_pikachu_style",
+    "ip_name": "皮卡丘",
+    "content": "【皮卡丘】",
+    "engagement_score": null,
+    "timestamp": "2026-03-28T17:32:14.856Z",
+    "source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_meme_caijukun_style",
+    "ip_name": "蔡徐坤",
+    "content": "【蔡徐坤】",
+    "engagement_score": null,
+    "timestamp": "2026-03-28T17:32:14.856Z",
+    "source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "ip_name": "肖战",
+    "content": "【肖战】",
+    "engagement_score": null,
+    "timestamp": "2026-03-28T17:34:10.167Z",
+    "source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_pikachu_style",
+    "ip_name": "皮卡丘",
+    "content": "【皮卡丘】",
+    "engagement_score": null,
+    "timestamp": "2026-03-28T17:34:10.167Z",
+    "source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_meme_caijukun_style",
+    "ip_name": "蔡徐坤",
+    "content": "【蔡徐坤】",
+    "engagement_score": null,
+    "timestamp": "2026-03-28T17:34:10.167Z",
+    "source": "bocha"
+  },
+  {
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "ip_name": "肖战",
+    "content": "【肖战】",
+    "engagement_score": 0.82,
+    "timestamp": "2026-03-28T17:34:13.471Z"
+  },
+  {
+    "gene_id": "gene_ip_pikachu_style",
+    "ip_name": "皮卡丘",
+    "content": "【皮卡丘】",
+    "engagement_score": 0.87,
+    "timestamp": "2026-03-28T17:34:13.472Z"
+  },
+  {
+    "gene_id": "gene_ip_meme_caijukun_style",
+    "ip_name": "蔡徐坤",
+    "content": "【蔡徐坤】",
+    "engagement_score": 0.94,
+    "timestamp": "2026-03-28T17:34:13.472Z"
+  },
+  {
+    "id": "post_1774719824654",
+    "ip": "xiao_zhan",
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "topic": "用户请求生成",
+    "content": "江湖这么大，却只有你能让本座此刻心动。你，即使风雨来袭，我也永远在你身后。#肖战藏海传",
+    "timestamp": "2026-03-28T17:43:44.653Z",
+    "user_score": null,
+    "user_feedback": null,
+    "evolved_from": "首次生成"
+  },
+  {
+    "id": "post_1774719841041",
+    "ip": "xiao_zhan",
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "topic": "用户请求生成",
+    "content": "江湖深远，TA的离去只是風景。终有一天，会有新的故事，等待在某个转角。#肖战藏海传 #向前看",
+    "timestamp": "2026-03-28T17:44:01.040Z",
+    "user_score": null,
+    "user_feedback": null,
+    "evolved_from": "根据反馈调整"
+  },
+  {
+    "id": "post_1774720572965",
+    "ip": "pikachu",
+    "gene_id": "gene_ip_pikachu_style",
+    "topic": "用户请求生成",
+    "content": "⚡赛博朋克版⚡ 霓虹闪烁，皮卡丘身着机械战甲，雷电在指尖跳舞。\"以凡人之躯，比肩神明！\" #皮卡丘 #赛博",
+    "timestamp": "2026-03-28T17:56:12.965Z",
+    "user_score": null,
+    "user_feedback": null,
+    "evolved_from": "首次生成"
+  },
+  {
+    "id": "post_1774720703920",
+    "ip": "pikachu",
+    "gene_id": "gene_ip_pikachu_style",
+    "topic": "用户请求生成",
+    "content": "⚡赛博朋克版⚡ 霓虹闪烁，皮卡丘身着机械战甲，雷电在指尖跳舞。\"以凡人之躯，比肩神明！\" #皮卡丘 #赛博",
+    "timestamp": "2026-03-28T17:58:23.919Z",
+    "user_score": null,
+    "user_feedback": null,
+    "evolved_from": "根据反馈调整"
+  },
+  {
+    "id": "post_1774721179414",
+    "ip": "pikachu",
+    "gene_id": "gene_ip_pikachu_style",
+    "content": "⚡赛博朋克版⚡ 霓虹闪烁，皮卡丘身着机械战甲，雷电在指尖跳舞。\"以凡人之躯，比肩神明！\" #皮卡丘 #赛博",
+    "timestamp": "2026-03-28T18:06:19.414Z",
+    "user_score": null
+  },
+  {
+    "id": "post_1774722055322",
+    "ip": "pikachu",
+    "gene_id": "gene_ip_pikachu_style",
+    "content": "🐉龙年版🐉 红金鳞片加身，祥云环绕，皮卡丘化作雷龙降世。#皮卡丘 #龙年",
+    "timestamp": "2026-03-28T18:20:55.322Z",
+    "user_score": null,
+    "variant": "longyear"
+  },
+  {
+    "id": "post_1774750259509_etsy",
+    "ip": "xiao_zhan",
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "emotion": "开心",
+    "prompt": "今天肖战新剧开播超开心！帮我写一条藏海传风格的应援文案！",
+    "content": "月落藏海，剑气纵横。战意正浓时，他回眸一笑——此刻江湖，因你而生动。#肖战藏海传 #国风武侠",
+    "timestamp": "2026-03-29T02:10:59.509Z",
+    "user_score": 7,
+    "user_feedback": "有话题标签，IP契合度高",
+    "evolved_from": "原始版本"
+  },
+  {
+    "id": "post_1774750259512_vh1c",
+    "ip": "pikachu",
+    "gene_id": "gene_ip_pikachu_style",
+    "emotion": "平静",
+    "prompt": "帮我写一段赛博朋克版皮卡丘的造型介绍",
+    "content": "【赛博觉醒版】霓虹电弧环绕全身，机械战甲与雷电共鸣。充能完毕，系统已升级——这个时代，由我定义。 ⚡🤖 #皮卡丘赛博版",
+    "timestamp": "2026-03-29T02:10:59.512Z",
+    "user_score": 8,
+    "user_feedback": "长度适中，有话题标签，风格感强",
+    "evolved_from": "原始版本"
+  },
+  {
+    "id": "post_1774750259513_2vhx",
+    "ip": "xiao_zhan",
+    "gene_id": "gene_ip_xiao_zhan_style",
+    "emotion": "难过",
+    "prompt": "心情不好，用肖战藏海传的风格帮我写个晚安文案",
+    "content": "夜深藏海，星河无声。有些别离，是为了更好的重逢。愿你我，都能等到那个转角。#肖战藏海传 #晚安",
+    "timestamp": "2026-03-29T02:10:59.513Z",
+    "user_score": 6,
+    "user_feedback": "有话题标签，IP契合度高，情感深度不够",
+    "evolved_from": "原始版本"
+  },
+  {
+    "id": "post_1774750259513_4wkm",
+    "ip": "caijukun",
+    "gene_id": "gene_ip_meme_caijukun_style",
+    "emotion": "搞笑",
+    "prompt": "帮我生成一条我的刀盾蔡徐坤风格的搞笑内容",
+    "content": "【我的刀盾·蔡徐坤出击】手持钻石剑，身披皮革甲，准备打怪——结果发现Boss是自己的练习时长两年半。哥们，这局没法打。😂 #蔡徐坤 #我的刀盾",
+    "timestamp": "2026-03-29T02:10:59.513Z",
+    "user_score": 8,
+    "user_feedback": "长度适中，有话题标签，搞笑感到位",
+    "evolved_from": "原始版本"
+  },
+  {
+    "id": "post_1774757242550",
+    "ip": "caijukun",
+    "gene_id": "gene_ip_meme_caijukun_style",
+    "emotion": "搞笑",
+    "prompt": "用户想吃蔡徐坤的瓜",
+    "content": "【我的刀盾·坤坤吃瓜篇】练习生正在练习唱跳 rap——突然掏出篮球：哥们，这瓜保熟吗？结果篮球自己滚去微博热搜了。两年半的功力，全用在吃瓜上了。🍉🏀 #蔡徐坤 #我的刀盾 #吃瓜",
+    "timestamp": "2026-03-29T04:07:22.550Z",
+    "user_score": 6,
+    "user_feedback": "瓜太少了不够吃，下次搞多点",
+    "evolved_from": "加强反转 + 热点梗融合 → 反馈：内容量不够"
+  },
+  {
+    "id": "hotspot_1774757346182",
+    "type": "hotspot_search",
+    "ip": "caijukun",
+    "timestamp": "2026-03-29T04:09:06.182Z",
+    "query": "蔡徐坤 最新动态 2026",
+    "hotspots": [
+      {
+        "title": "蔡徐坤首张同名专辑《KUN》2 月 6 日正式上线",
+        "snippet": "11 首歌曲同步登陆 QQ 音乐、酷狗音乐和酷我音乐",
+        "keywords": [
+          "新专辑",
+          "KUN",
+          "音乐"
+        ]
+      },
+      {
+        "title": "蔡徐坤直播回应鬼畜视频和篮球梗",
+        "snippet": "想怎么发就怎么发吧。我是蔡徐坤，我同意",
+        "keywords": [
+          "直播",
+          "篮球梗",
+          "释怀"
+        ]
+      },
+      {
+        "title": "直播 1887.8 万人次观看，3 天涨粉 130 万",
+        "snippet": "关闭美颜、禁用礼物打赏，活人感备受好评",
+        "keywords": [
+          "直播",
+          "涨粉",
+          "素颜"
+        ]
+      },
+      {
+        "title": "上海线下活动生图曝光",
+        "snippet": "蔡徐坤今日份线下活动生图，状态怎么样",
+        "keywords": [
+          "线下活动",
+          "上海",
+          "生图"
+        ]
+      }
+    ],
+    "top_keywords": [
+      "新专辑 KUN",
+      "篮球梗",
+      "直播",
+      "我是蔡徐坤我同意",
+      "涨粉 130 万"
+    ]
+  },
+  {
+    "id": "image_1774757381353",
+    "type": "image_generation",
+    "ip": "caijukun",
+    "gene_id": "gene_ip_meme_caijukun_style",
+    "topic": "我的刀盾·坤坤吃瓜篇",
+    "prompt": "我的刀盾 Minecraft 风格，蔡徐坤卡通形象，手持钻石剑和篮球，身穿皮革盔甲和背带裤，正在吃西瓜，搞笑沙雕风格，像素艺术，Minecraft 游戏画面，色彩鲜艳，幽默氛围，2D 游戏插画风格",
+    "image_path": "/root/openclaw/evolver/output/images/caijukun_mydun_1774757375256.png",
+    "timestamp": "2026-03-29T04:09:41.353Z",
+    "user_score": 6,
+    "user_feedback": "图片有点纯哈哈哈，不够沙雕",
+    "evolved_from": "Minecraft 风格 → 反馈：需要更沙雕/更搞笑"
+  },
+  {
+    "timestamp": "2026-03-29T04:37:04.886Z",
+    "step": 6,
+    "phase": "gene_evolution",
+    "evolution_type": "bundle_publish_v3",
+    "bundles": [
+      {
+        "bundle_id": "bundle_81d8a169331ecc66",
+        "gene": "gene_trend_elements_capture_v3",
+        "description": "热点捕捉 v3: 内容量×3 (4 平台→6 平台，单次输出 3-5 条)",
+        "user_feedback": "瓜太少了不够吃",
+        "decision": "accept",
+        "reason": "auto_promoted"
+      },
+      {
+        "bundle_id": "bundle_046ebce27f8cb27f",
+        "gene": "gene_2d_image_generation_v3",
+        "description": "图片生成 v3: 沙雕风格增强 (加入沙雕/搞笑/夸张/表情包关键词)",
+        "user_feedback": "图片有点纯哈哈哈，不够沙雕",
+        "decision": "accept",
+        "reason": "auto_promoted"
+      }
+    ]
+  }
+]

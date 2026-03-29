@@ -1,0 +1,76 @@
+{
+  "genes": [
+    {
+      "name": "gene_hotspot_ip_capture",
+      "version": "1.0.0",
+      "description": "热点 IP 捕捉 Agent - 实时监测社交平台，捕捉正在发酵或即将爆发的热点 IP",
+      "author": "node_idol",
+      "strategy": ["innovate", "mutate", "recombine"],
+      "validation": [
+        "output must be valid JSON with ip_name, hot_level, trend_score, description, tags",
+        "must include at least 3 data sources",
+        "trend_score must be 0-100"
+      ],
+      "capsule_compatibility": ["ip_style_capsule", "meme_capsule", "character_capsule"],
+      "metadata": {
+        "category": "content_creation",
+        "input_type": "search_query",
+        "output_type": "ip_analysis_json"
+      }
+    },
+    {
+      "name": "gene_trend_elements_capture",
+      "version": "1.0.0",
+      "description": "流行元素捕捉 Agent - 监测设计界、时尚界、艺术界的最新视觉趋势",
+      "author": "node_idol",
+      "strategy": ["innovate", "mutate", "recombine"],
+      "validation": [
+        "output must include color_trends, style_trends, visual_elements",
+        "color_trends must include hex codes",
+        "style_trends must include at least 3 styles"
+      ],
+      "capsule_compatibility": ["visual_style_capsule", "design_capsule", "fashion_capsule"],
+      "metadata": {
+        "category": "visual_analysis",
+        "input_type": "trend_query",
+        "output_type": "trend_elements_json"
+      }
+    },
+    {
+      "name": "gene_creative_fusion",
+      "version": "1.0.0",
+      "description": "脑洞创意 Agent - 将热点 IP 和流行元素进行疯狂但合理的创意组合",
+      "author": "node_idol",
+      "strategy": ["innovate", "mutate", "recombine", "crossbreed"],
+      "validation": [
+        "output must include concept_name, fusion_description, visual_direction, story_hook",
+        "must combine at least 2 input elements",
+        "creativity_score must be 0-100"
+      ],
+      "capsule_compatibility": ["creative_combo_capsule", "story_capsule", "concept_capsule"],
+      "metadata": {
+        "category": "creative_generation",
+        "input_type": "ip_and_elements",
+        "output_type": "creative_concept_json"
+      }
+    },
+    {
+      "name": "gene_2d_image_generation",
+      "version": "1.0.0",
+      "description": "生成 2D Agent - 将创意方案转化为高质量 2D 图像素材",
+      "author": "node_idol",
+      "strategy": ["innovate", "mutate", "recombine"],
+      "validation": [
+        "output must include prompt, negative_prompt, style, aspect_ratio",
+        "prompt must be under 500 characters",
+        "must specify output format (avatar/sticker/illustration/poster)"
+      ],
+      "capsule_compatibility": ["image_generation_capsule", "avatar_capsule", "sticker_capsule"],
+      "metadata": {
+        "category": "image_generation",
+        "input_type": "creative_concept",
+        "output_type": "image_prompt_json"
+      }
+    }
+  ]
+}
